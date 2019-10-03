@@ -1,7 +1,8 @@
 create log file at `C:\Users\username\AppData\Local\Blizzard\Hearthstone\log.config`
 
 
-```[Power]
+```
+[Power]
 LogLevel=1
 FilePrinting=True
 ConsolePrinting=True
@@ -41,4 +42,5 @@ LogLevel=1
 FilePrinting=True
 ConsolePrinting=False
 ScreenPrinting=False
-Verbose=False```
+Verbose=False
+```
