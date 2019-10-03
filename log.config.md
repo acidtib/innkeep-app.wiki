@@ -1,3 +1,6 @@
+create log file at `C:\Users\username\AppData\Local\Blizzard\Hearthstone\log.config`
+
+
 ```[Power]
 LogLevel=1
 FilePrinting=True
